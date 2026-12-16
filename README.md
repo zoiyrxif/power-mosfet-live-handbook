@@ -1,6 +1,6 @@
 # Power MOSFET Live Handbook
 
-**[中文介绍](#中文介绍) · [English](#english) · [Download HTML / 下载手册](Power%20MOSFET%20Live%20Handbook_V1.1.html)**
+**[中文介绍](#中文介绍) · [English](#english) · [动态案例 / Demos](#demos) · [Download HTML / 下载手册](Power%20MOSFET%20Live%20Handbook_V1.1.html)**
 
 **V1.1**　|　**2026-12-16**　|　**[Aaron Fang](https://github.com/zoiyrxif)**　|　中文 / English　|　Offline HTML
 
@@ -9,7 +9,9 @@
 从规格书里的一行参数出发，观察它如何影响真实电路中的波形和损耗。手册把器件剖面、开关时序、计算示例和交互仿真放进一个 HTML 文件，适合功率电子工程师和学生离线查阅。
 
 > [!TIP]
-> **先试一个问题：栅极电阻越小，关断就越好吗？** 在「MOSFET 驱动设计」中保持其他输入相同，依次选择 **2.2 Ω、6.8 Ω 和 22 Ω**。比较关断边沿、振铃和损耗，看看三种设置各有什么代价。
+> **栅极电阻越小，关断就越好吗？** 在「MOSFET 驱动设计」中保持其他输入相同，依次选择 **2.2 Ω、6.8 Ω 和 22 Ω**。比较关断边沿、振铃和损耗，看看三种设置各有什么代价。
+
+![知识架构图 · 器件基础、开关过程和电路应用](map-zh.png)
 
 ### V1.1 新增
 
@@ -34,6 +36,8 @@ Explore how a MOSFET datasheet parameter affects circuit waveforms and losses. T
 > [!TIP]
 > **Does faster turn-off always help?** In the gate drive demo, switch between **2.2 Ω, 6.8 Ω and 22 Ω** with the other inputs fixed. Compare turn-off speed, ringing and loss at each setting.
 
+![Knowledge map of device fundamentals, switching behavior and circuit applications](map-en.png)
+
 ### New in V1.1
 
 - **Motor drives** — Trace freewheeling paths, adjust gate drive current and dead time, and examine switching stress during three-phase commutation.
@@ -49,6 +53,36 @@ Explore how a MOSFET datasheet parameter affects circuit waveforms and losses. T
 | **Gate drive** · What can prevent false turn-on? | Explore gate-drain coupling and Miller clamping alongside switching waveforms. |
 
 **Run offline** — Open the [handbook file](Power%20MOSFET%20Live%20Handbook_V1.1.html), select **Download raw file** and open the downloaded file in a browser. Select **EN** for English, **V1.1** for release history and **©** for copyright and contact details.
+
+## Demos
+
+以下三段动画截自 V1.1 手册。波形和数值来自手册中的教学仿真。
+
+These clips show the V1.1 handbook in action. The waveforms and values come from its teaching simulations.
+
+### 01　器件剖面 · Planar vs. trench gates
+
+在 **VGS = 10 V** 时，沿蓝色虚线看电子如何穿过沟道。左图的电子先沿表面横向移动，再转向漏极。右图的电子沿沟槽侧壁向下移动。
+
+At **VGS = 10 V**, follow the blue dots. Electrons travel along the surface before turning toward the drain in the planar device (left). In the trench device (right), they move down the trench sidewalls.
+
+![平面栅与沟槽栅的导通路径 · Electron paths in planar and trench MOSFETs](cross-section.gif)
+
+### 02　栅极电阻与关断损耗 · Gate resistance and turn-off loss
+
+将母线电压设为 **48 V**，电流设为 **40 A**，开关频率设为 **200 kHz**，依次观察 **2.2 Ω、6.8 Ω、22 Ω** 三处停顿。左图绿色漏源电压波形的振铃逐渐减弱，底部红字显示的单次关断能量估算值依次为 **55、134、396 μJ**。
+
+At **48 V, 40 A and 200 kHz**, the sweep pauses at **2.2 Ω, 6.8 Ω and 22 Ω**. Ringing fades on the green drain voltage trace as estimated turn-off energy rises from **55 to 134 to 396 μJ** per event.
+
+![调节栅极电阻后关断波形的变化 · Turn-off waveforms as gate resistance increases](gate-drive.gif)
+
+### 03　缓启动与浪涌电流 · Soft start and inrush current
+
+输入电压为 **12 V**，负载电容为 **150 μF**。左图显示直接开通时的浪涌电流。看右图的蓝色电流和绿色输出电压，限流目标从 **1 A** 提高到 **6 A** 时，输出电压上升时间从 **1.8 ms** 缩短至 **0.3 ms**。
+
+With a **12 V** input and **150 μF** load capacitor, the left panel shows inrush at direct turn-on. On the right, raising the current limit (blue) from **1 A to 6 A** shortens the output voltage rise time (green) from **1.8 ms to 0.3 ms**.
+
+![限流目标与输出电压上升时间 · Current limit and output voltage rise time](soft-start.gif)
 
 ---
 
