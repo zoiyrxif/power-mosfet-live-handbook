@@ -1,8 +1,8 @@
 # Power MOSFET Live Handbook
 
-**[中文介绍](#中文介绍) · [English](#english) · [动态案例 / Demos](#demos) · [Download HTML / 下载手册](Power%20MOSFET%20Live%20Handbook_V1.1.html)**
+**[中文介绍](#中文介绍) · [English](#english) · [动态案例 / Demos](#demos) · [Download HTML / 下载手册](Power%20MOSFET%20Live%20Handbook_V1.11.html)**
 
-**V1.1**　|　**2026-12-16**　|　**[Aaron Fang](https://github.com/zoiyrxif)**　|　中文 / English　|　Offline HTML
+**V1.11**　|　**2026-12-17**　|　**[Aaron Fang](https://github.com/zoiyrxif)**　|　中文 / English　|　Offline HTML
 
 ## 中文介绍
 
@@ -12,6 +12,10 @@
 > **栅极电阻越小，关断就越好吗？** 在「MOSFET 驱动设计」中保持其他输入相同，依次选择 **2.2 Ω、6.8 Ω 和 22 Ω**。比较关断边沿、振铃和损耗，看看三种设置各有什么代价。
 
 ![知识架构图 · 器件基础、开关过程和电路应用](map-zh.png)
+
+### V1.11 更新
+
+修复了部分图示错误。在「规格书及其参数测量」中，打开**电容**或**内部栅极电阻**条目即可查看新增的动态演示。
 
 ### V1.1 新增
 
@@ -27,7 +31,7 @@
 | **同步 Buck** · 换流损耗出现在哪个阶段？ | 跟踪开关周期中的电流路径，查看死区、反向恢复和振铃。 |
 | **栅极驱动** · 如何抑制误导通？ | 对照驱动波形，观察栅漏耦合与米勒钳位的作用。 |
 
-**使用方法**　点击 [手册文件](Power%20MOSFET%20Live%20Handbook_V1.1.html)，选择 **Download raw file**，下载后用浏览器打开。点击 **EN** 切换英文，点击 **V1.1** 查看更新记录，点击 **©** 查看版权和联系方式。
+**使用方法**　点击 [手册文件](Power%20MOSFET%20Live%20Handbook_V1.11.html)，选择 **Download raw file**，下载后用浏览器打开。点击 **EN** 切换英文，点击 **V1.11** 查看更新记录，点击 **©** 查看版权和联系方式。
 
 ## English
 
@@ -37,6 +41,10 @@ Explore how a MOSFET datasheet parameter affects circuit waveforms and losses. T
 > **Does faster turn-off always help?** In the gate drive demo, switch between **2.2 Ω, 6.8 Ω and 22 Ω** with the other inputs fixed. Compare turn-off speed, ringing and loss at each setting.
 
 ![Knowledge map of device fundamentals, switching behavior and circuit applications](map-en.png)
+
+### New in V1.11
+
+This update corrects several diagrams. Open **Capacitance** or **Internal Gate Resistance** under **Datasheet and Measurements** to explore the new animations.
 
 ### New in V1.1
 
@@ -52,7 +60,7 @@ Explore how a MOSFET datasheet parameter affects circuit waveforms and losses. T
 | **Synchronous buck** · Where do commutation losses arise? | Follow current through the switching cycle, including dead time, reverse recovery and ringing. |
 | **Gate drive** · What can prevent false turn-on? | Explore gate-drain coupling and Miller clamping alongside switching waveforms. |
 
-**Run offline** — Open the [handbook file](Power%20MOSFET%20Live%20Handbook_V1.1.html), select **Download raw file** and open the downloaded file in a browser. Select **EN** for English, **V1.1** for release history and **©** for copyright and contact details.
+**Run offline** — Open the [handbook file](Power%20MOSFET%20Live%20Handbook_V1.11.html), select **Download raw file** and open the downloaded file in a browser. Select **EN** for English, **V1.11** for release history and **©** for copyright and contact details.
 
 ## Demos
 
