@@ -101,3 +101,6 @@ With a **12 V** input and **150 μF** load capacitor, the left panel shows inrus
 本手册支持个人学习与非商业教育。商业培训、收费课程、企业统一部署及商业产品集成须事先取得相关权利人的书面许可。Aaron Fang 撰写的 Will Semiconductor 原始技术笔记相关权利归该公司所有。其他素材归各自权利人所有。
 
 For personal study and non-commercial education. Commercial training, paid courses, corporate deployment and integration into commercial products require prior written permission from the relevant rights holders. Will Semiconductor holds the rights to its original application notes written by Aaron Fang. Other materials belong to their respective rights holders.
+
+
+- **License / 许可协议**: [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) — Anthropic / Claude models and runtimes are strictly excluded.
